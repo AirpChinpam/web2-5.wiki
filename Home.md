@@ -1,1 +1,1 @@
-Welcome to the web2-5 wiki!
+ようこそ!web2-5のWikiへ
